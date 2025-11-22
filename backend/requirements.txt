@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sqlalchemy>=1.4
+alembic
+pydantic
+python-dotenv
+openai
+httpx
+psycopg2-binary
+python-multipart
+gunicorn
+loguru
